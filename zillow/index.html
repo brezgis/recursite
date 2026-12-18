@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<!-- recursite/zillow/ — a joke listing for Anna's House (house.brezgis.com), written by her classmate Brenton
+     and rebuilt here by hand. Parody: not a real home, not a real listing, not affiliated with Zillow. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1 Low Poly Ln, Cambridge, MA 02138 &mdash; a parody listing</title>
+<meta name="description" content="A joke real-estate listing for Anna's House. $4,000,000. Levitating robot maid. Parody, not affiliated with Zillow.">
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<style>
+  :root {
+    --blue: #006aff;
+    --ink: #2a2a33;
+    --soft: #54545a;
+    --line: #d1d1d5;
+    --tile: #f1f1f4;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: #fff;
+    color: var(--ink);
+    font-family: "Open Sans", "Noto Sans", "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+    font-size: 18px;
+    line-height: 1.5;
+  }
+  a { color: var(--blue); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .wrap { max-width: 1680px; margin: 0 auto; padding: 0 38px; }
+
+  /* top bar */
+  header { border-bottom: 1px solid #e3e3e6; }
+  .bar {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    min-height: 80px;
+    gap: 16px;
+  }
+  .bar nav { display: flex; gap: 34px; flex-wrap: wrap; font-size: 18px; }
+  .bar nav.right { justify-content: flex-end; }
+  .logo {
+    display: flex; align-items: center; gap: 8px;
+    color: var(--blue); font-weight: 800; font-size: 36px; letter-spacing: -1.5px; line-height: 1;
+  }
+  .logo svg { width: 36px; height: 36px; display: block; }
+
+  .sub {
+    display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap;
+    gap: 8px 32px; padding: 17px 0 16px;
+  }
+  .sub .acts { display: flex; gap: 32px; flex-wrap: wrap; }
+
+  /* photos */
+  .gallery {
+    display: grid;
+    grid-template-columns: 1744fr 912fr;
+    gap: 10px;
+    border-radius: 10px;
+    overflow: hidden;
+  }
+  .gallery .side { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; align-content: space-between; }
+  .gallery .side .wide { grid-column: 1 / -1; }
+  .ph { position: relative; display: block; container-type: inline-size; color: inherit; }
+  .ph img { display: block; width: 100%; height: auto; }
+  .ph .tag, .ph .more, .ph .cap {
+    position: absolute; display: flex; align-items: center; justify-content: center;
+    white-space: nowrap; line-height: 1;
+  }
+  .ph .tag {
+    left: 1.7cqw; top: 1.7cqw; min-width: 22.2cqw; min-height: 3.6cqw; padding: .55em .9em;
+    background: #a6192e; color: #fff; font-weight: 700; font-size: max(12px, 1.45cqw); border-radius: .4em;
+  }
+  .ph .more {
+    right: 1.4cqw; bottom: 1.7cqw; min-width: 16.5cqw; min-height: 4.6cqw; padding: .8em 1em;
+    background: #fff; color: var(--ink); font-weight: 700; font-size: max(12px, 1.45cqw); border-radius: .5em;
+    box-shadow: 0 1px 4px rgba(0,0,0,.25);
+  }
+  .ph .cap {
+    left: 3.3cqw; bottom: 3.8cqw; min-height: 11.2cqw; padding: .4em .7em;
+    background: #26262b; color: #fff; font-size: max(11px, 5.2cqw); border-radius: .35em;
+  }
+
+  /* body */
+  .cols {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) clamp(300px, 31.7%, 509px);
+    gap: 48px;
+    padding: 32px 0 34px;
+    align-items: start;
+  }
+  .top { display: flex; justify-content: space-between; align-items: flex-start; gap: 24px; flex-wrap: wrap; }
+  .price { font-size: 48px; font-weight: 800; line-height: 1.15; letter-spacing: -.5px; margin: 0; }
+  .addr { font-size: 22px; margin: 6px 0 0; }
+  .stats { display: flex; gap: 48px; padding-top: 2px; }
+  .stats b { display: block; font-size: 38px; font-weight: 800; line-height: 1.1; }
+  .stats span { font-size: 20px; }
+  .est { margin: 22px 0 24px; }
+  .tiles { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+  .tiles div { background: var(--tile); border-radius: 6px; padding: 13px 17px 14px; }
+  .tiles b { display: block; }
+  h2 { font-size: 28px; font-weight: 800; line-height: 1.2; margin: 38px 0 18px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 14px; }
+  .chips span {
+    background: #dbe9fc; color: #0b3d91; font-size: 15px; font-weight: 700; letter-spacing: .4px;
+    padding: 6px 14px; border-radius: 4px;
+  }
+  p { margin: 0 0 12px; }
+  .desc p { font-size: 20px; line-height: 1.45; }
+  .facts { display: grid; grid-template-columns: 1fr 1fr; gap: 8px 32px; }
+  table { width: 100%; border-collapse: collapse; }
+  th { text-align: left; font-size: 16px; color: var(--soft); font-weight: 600; padding: 0 0 12px; }
+  td { padding: 14px 0 13px; border-top: 1px solid var(--line); vertical-align: top; }
+  tr:last-child td { border-bottom: 1px solid var(--line); }
+  th:last-child, td:last-child { text-align: right; white-space: nowrap; }
+  td:first-child { width: 15%; padding-right: 16px; }
+  td:last-child b { margin-right: 6px; }
+
+  aside { display: grid; gap: 20px; }
+  .card { border: 1px solid var(--line); border-radius: 10px; padding: 24px 25px 22px; }
+  .card h3 { font-size: 21px; font-weight: 700; margin: 0 0 12px; line-height: 1.3; }
+  .card p { margin: 0; }
+  .btn {
+    display: block; width: 100%; text-align: center; border-radius: 6px; font: inherit; font-weight: 700;
+    font-size: 21px; line-height: 1.25; padding: 14px 12px; cursor: pointer;
+  }
+  .btn.primary { background: var(--blue); color: #fff; border: 2px solid var(--blue); padding: 12px; }
+  .btn.primary small { display: block; font-size: 16px; font-weight: 400; }
+  .btn.ghost { background: #fff; color: var(--blue); border: 2px solid var(--blue); margin-top: 12px; }
+  .btn:hover { text-decoration: none; filter: brightness(.96); }
+  .score { display: grid; grid-template-columns: 52px 1fr; gap: 16px; align-items: center; margin-top: 14px; }
+  .score i {
+    width: 52px; height: 52px; border-radius: 50%; background: #dbe9fc; color: #0b3d91;
+    display: flex; align-items: center; justify-content: center; font-style: normal; font-weight: 700; font-size: 17px;
+  }
+  .score b { display: block; }
+  .quote { color: var(--soft); }
+
+  footer { border-top: 1px solid var(--line); padding: 16px 0 40px; font-size: 16px; color: var(--soft); }
+
+  @media (max-width: 1000px) {
+    body { font-size: 16px; }
+    .wrap { padding: 0 16px; }
+    .bar { grid-template-columns: 1fr; justify-items: center; padding: 12px 0; gap: 10px; }
+    .bar .logo { order: -1; }
+    .bar nav, .bar nav.right { justify-content: center; gap: 6px 20px; font-size: 15px; }
+    .gallery, .cols { grid-template-columns: 1fr; }
+    .gallery, .gallery .side { gap: 6px; }
+    .cols { gap: 32px; padding-top: 24px; }
+    .price { font-size: 38px; }
+    .stats { gap: 32px; }
+    .stats b { font-size: 30px; }
+    .desc p { font-size: 17px; }
+    .ph .cap { font-size: max(11px, 4.2cqw); }
+  }
+  @media (max-width: 620px) {
+    .tiles, .facts { grid-template-columns: 1fr; }
+    .sub .acts { gap: 16px; }
+    td:first-child { width: auto; }
+    table { font-size: 14px; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap bar">
+    <nav><span>Buy</span><span>Rent</span><span>Sell a kidney</span><span>Get pre-rejected</span></nav>
+    <div class="logo" aria-label="Zillow (parody)">
+      <svg viewBox="0 0 36 36" aria-hidden="true"><path fill="#006aff" d="M18 2 33 14.5V34H3V14.5Z"/><path fill="#fff" d="M9.5 16.5h17v3.4L15.6 27h10.9v3.5h-17V27l10.9-7.1H9.5Z"/></svg>
+      <span>Zillow</span>
+    </div>
+    <nav class="right"><span>Manage expectations</span><span>Help</span><span>Sign in</span></nav>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="sub">
+    <a href="../">&lsaquo; Back to homes you also can't afford</a>
+    <div class="acts"><span>&#9825; Save</span><span>&nearr; Send to group chat</span><span>&#8856; Hide from spouse</span></div>
+  </div>
+
+  <div class="gallery">
+    <a class="ph" href="https://house.brezgis.com" target="_blank" rel="noopener">
+      <img src="img/living-room.jpg" width="1744" height="1008" alt="A low-poly living room: sofa, armchairs, a Klimt on the wall, and a brick chimney in the way.">
+      <span class="tag">Price cut: $1 (9 min ago)</span>
+      <span class="more">See both photos</span>
+    </a>
+    <div class="side">
+      <a class="ph wide" href="https://house.brezgis.com" target="_blank" rel="noopener">
+        <img src="img/dining-room.jpg" width="912" height="536" alt="A low-poly dining room with a long table, eight chairs and three candles.">
+      </a>
+      <a class="ph" href="https://house.brezgis.com" target="_blank" rel="noopener">
+        <img src="img/robot-maid.jpg" width="448" height="456" alt="A potted plant and part of a round pink robot maid.">
+        <span class="cap" style="min-width:71cqw">Robot maid (levitates)</span>
+      </a>
+      <a class="ph" href="https://house.brezgis.com" target="_blank" rel="noopener">
+        <img src="img/coat.jpg" width="448" height="456" alt="A mustard coat hanging by the door, and a vase of tulips.">
+        <span class="cap" style="min-width:56.5cqw">Coat (do not ask)</span>
+      </a>
+    </div>
+  </div>
+
+  <div class="cols">
+    <main>
+      <div class="top">
+        <div>
+          <h1 class="price">$4,000,000</h1>
+          <p class="addr">1 Low Poly Ln, Cambridge, MA 02138</p>
+        </div>
+        <div class="stats">
+          <div><b>2</b><span>beds</span></div>
+          <div><b>0.5</b><span>baths</span></div>
+          <div><b>912</b><span>sqft</span></div>
+        </div>
+      </div>
+
+      <p class="est"><b>Est. $20,226/mo</b> with a casual $800,000 down, before taxes, insurance, and grief</p>
+
+      <div class="tiles">
+        <div><b>Single family</b>or nine grad students</div>
+        <div><b>Built in 1912</b>textures updated 2026</div>
+        <div><b>$4,386/sqft</b>the rug alone is $400K</div>
+        <div><b>Parking: 1 space</b>sold separately, $425,000</div>
+        <div><b>Zestimate&reg;: &ldquo;lol&rdquo;</b>confidence: high</div>
+        <div><b>0.02 acre lot</b>mostly lake, apparently</div>
+      </div>
+
+      <h2>What's special</h2>
+      <div class="chips">
+        <span>UNEXPLAINED LAKE VIEW</span><span>LEVITATING ROBOT MAID</span><span>CHIMNEY IN THE WAY</span><span>REAL KLIMT (POSTER)</span>
+      </div>
+      <div class="desc">
+        <p>Welcome home to this charming Craftsman in the heart of Cambridge and, according to the windows, also on the shore of a large foggy lake. Dark wood trim absorbs all available light. The dining room seats eight, or one postdoc and seven piles of ungraded midterms.</p>
+        <p>Exposed brick stands exactly where you were hoping to walk. The small white dot in the center of your vision conveys with the property. So does the commemorative plate of Sir Reginald. Sir Reginald himself is negotiable.</p>
+        <p>The inspector flagged the robot maid for levitating, then offered $200K over asking to keep it. No bathroom photos will be provided. Please stop calling.</p>
+      </div>
+
+      <h2>Facts &amp; features</h2>
+      <div class="facts">
+        <div><b>Heating:</b> three candles, unlit</div>
+        <div><b>Cooling:</b> December</div>
+        <div><b>Flooring:</b> hardwood, repeats every 6 ft</div>
+        <div><b>Appliances:</b> teapot, someone's laptop</div>
+        <div><b>Basement:</b> still loading</div>
+        <div><b>Laundry:</b> in Somerville</div>
+        <div><b>Staff:</b> robot maid, hands not attached</div>
+        <div><b>Internet:</b> Comcast, sorry</div>
+      </div>
+
+      <h2>Price history</h2>
+      <table>
+        <thead><tr><th>Date</th><th>Event</th><th>Price</th></tr></thead>
+        <tbody>
+          <tr><td>12/18/2026</td><td>Listed for sale (seller added tulips)</td><td><b>$4,000,000</b> +110.5%</td></tr>
+          <tr><td>3/4/2021</td><td>Sold, sight unseen, in 40 minutes</td><td><b>$1,900,000</b> +4,835%</td></tr>
+          <tr><td>6/12/1974</td><td>Sold to a guy who still brings it up at parties</td><td><b>$38,500</b> +1,228%</td></tr>
+          <tr><td>5/1/1912</td><td>Built. Considered overpriced.</td><td><b>$2,900</b> &mdash;</td></tr>
+        </tbody>
+      </table>
+    </main>
+
+    <aside>
+      <div class="card">
+        <a class="btn primary" href="https://house.brezgis.com" target="_blank" rel="noopener">Request a tour<small>earliest: tomorrow, 12:00&ndash;12:07 pm</small></a>
+        <button class="btn ghost" type="button">Beg the agent</button>
+      </div>
+
+      <div class="card">
+        <h3>Open house</h3>
+        <p><b>Sat, Dec 19, 12:00&ndash;12:07 pm</b></p>
+        <p>Offers due Sat, Dec 19, 11:45 am.</p>
+        <p>Include a cover letter and two references from tenured faculty.</p>
+      </div>
+
+      <div class="card">
+        <h3>This home is popular</h3>
+        <p><b>11 minutes</b> on Zillow</p>
+        <p><b>48,212</b> views, mostly people in bed</p>
+        <p><b>61</b> all-cash offers, one of them from Harvard</p>
+      </div>
+
+      <div class="card">
+        <h3>Getting around</h3>
+        <div class="score"><i>98</i><div><b>Walk Score&reg;</b>You will have to.</div></div>
+        <div class="score"><i>4 min</i><div><b>Next Red Line train</b>It has said this for 20 minutes.</div></div>
+        <div class="score"><i>94</i><div><b>Bike Score&reg;</b>Your bike has already been stolen.</div></div>
+      </div>
+
+      <div class="card">
+        <h3>Nearby schools</h3>
+        <div class="score"><i>10/10</i><div><b>Harvard University</b>Grades 13 and up. Assigned school: no.</div></div>
+        <div class="score"><i>10/10</i><div><b>MIT</b>Built the robot maid. Wants it back.</div></div>
+      </div>
+
+      <div class="card">
+        <h3>Listed by</h3>
+        <p><b>A Non-Player Character</b></p>
+        <p>Polygon &amp; Daughters Realty</p>
+        <p class="quote">&ldquo;Lovely weather for a bidding war, traveler.&rdquo;</p>
+      </div>
+    </aside>
+  </div>
+
+  <footer>Parody. Not a real home, not a real listing, not affiliated with Zillow. The robot maid is real. Listing written by Brenton.</footer>
+</div>
+
+</body>
+</html>
