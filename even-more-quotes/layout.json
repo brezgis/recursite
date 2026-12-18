@@ -1565,6 +1565,72 @@
     "pad": 0,
     "source": ""
    }
+  },
+  {
+   "id": "b72",
+   "x": 134,
+   "y": 6049,
+   "w": 560,
+   "z": 1,
+   "rot": 0,
+   "type": "text",
+   "text": {
+    "text": "❦",
+    "font": "Times New Roman",
+    "size": 22,
+    "bold": false,
+    "italic": false,
+    "align": "center",
+    "color": "#8a7f5a",
+    "outline": false,
+    "bg": "none",
+    "pad": 0,
+    "source": ""
+   }
+  },
+  {
+   "id": "b73",
+   "x": 134,
+   "y": 6113,
+   "w": 560,
+   "z": 1,
+   "rot": 0,
+   "type": "text",
+   "text": {
+    "text": "“I think the diversity of data will win over baking inductive biases.”",
+    "font": "Times New Roman",
+    "size": 20,
+    "bold": false,
+    "italic": false,
+    "align": "left",
+    "color": "#000000",
+    "outline": false,
+    "bg": "none",
+    "pad": 0,
+    "source": ""
+   }
+  },
+  {
+   "id": "b74",
+   "x": 134,
+   "y": 6150,
+   "w": 560,
+   "z": 1,
+   "rot": 0,
+   "type": "text",
+   "text": {
+    "text": "— [Michael Galkin, Q&A, NeurReps 2026](https://www.neurreps.org/)",
+    "font": "Times New Roman",
+    "size": 15,
+    "bold": false,
+    "italic": false,
+    "align": "right",
+    "color": "#4a4a3a",
+    "outline": false,
+    "bg": "none",
+    "pad": 0,
+    "source": ""
+   }
   }
  ]
 }
