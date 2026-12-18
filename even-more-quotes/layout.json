@@ -203,141 +203,9 @@
    }
   },
   {
-   "id": "b10",
-   "x": 134,
-   "y": 752,
-   "w": 560,
-   "z": 1,
-   "rot": 0,
-   "type": "text",
-   "text": {
-    "text": "“The Analytical Engine has no pretensions whatever to originate any thing. It can do whatever we know how to order it to perform.”",
-    "font": "Times New Roman",
-    "size": 20,
-    "bold": false,
-    "italic": false,
-    "align": "left",
-    "color": "#000000",
-    "outline": false,
-    "bg": "none",
-    "pad": 0,
-    "source": ""
-   }
-  },
-  {
-   "id": "b11",
-   "x": 134,
-   "y": 818,
-   "w": 560,
-   "z": 1,
-   "rot": 0,
-   "type": "text",
-   "text": {
-    "text": "— [Ada Lovelace, Note G to her translation of L. F. Menabrea’s “Sketch of the Analytical Engine” (1843)](https://archive.org/details/india.history.resource.53369)",
-    "font": "Times New Roman",
-    "size": 15,
-    "bold": false,
-    "italic": false,
-    "align": "right",
-    "color": "#4a4a3a",
-    "outline": false,
-    "bg": "none",
-    "pad": 0,
-    "source": ""
-   }
-  },
-  {
-   "id": "b12",
-   "x": 134,
-   "y": 896,
-   "w": 560,
-   "z": 1,
-   "rot": 0,
-   "type": "text",
-   "text": {
-    "text": "❦",
-    "font": "Times New Roman",
-    "size": 22,
-    "bold": false,
-    "italic": false,
-    "align": "center",
-    "color": "#8a7f5a",
-    "outline": false,
-    "bg": "none",
-    "pad": 0,
-    "source": ""
-   }
-  },
-  {
-   "id": "b13",
-   "x": 134,
-   "y": 960,
-   "w": 560,
-   "z": 1,
-   "rot": 0,
-   "type": "text",
-   "text": {
-    "text": "“Or is it, that as in essence whiteness is not so much a colour as the visible absence of colour; and at the same time the concrete of all colours; is it for these reasons that there is such a dumb blankness, full of meaning, in a wide landscape of snows—a colourless, all-colour of atheism from which we shrink?”",
-    "font": "Times New Roman",
-    "size": 20,
-    "bold": false,
-    "italic": false,
-    "align": "left",
-    "color": "#000000",
-    "outline": false,
-    "bg": "none",
-    "pad": 0,
-    "source": ""
-   }
-  },
-  {
-   "id": "b14",
-   "x": 134,
-   "y": 1110,
-   "w": 560,
-   "z": 1,
-   "rot": 0,
-   "type": "text",
-   "text": {
-    "text": "— [Herman Melville, *Moby-Dick* (1851), ch. 42, “The Whiteness of the Whale”](https://www.gutenberg.org/ebooks/2701)",
-    "font": "Times New Roman",
-    "size": 15,
-    "bold": false,
-    "italic": false,
-    "align": "right",
-    "color": "#4a4a3a",
-    "outline": false,
-    "bg": "none",
-    "pad": 0,
-    "source": ""
-   }
-  },
-  {
-   "id": "b15",
-   "x": 134,
-   "y": 1168,
-   "w": 560,
-   "z": 1,
-   "rot": 0,
-   "type": "text",
-   "text": {
-    "text": "❦",
-    "font": "Times New Roman",
-    "size": 22,
-    "bold": false,
-    "italic": false,
-    "align": "center",
-    "color": "#8a7f5a",
-    "outline": false,
-    "bg": "none",
-    "pad": 0,
-    "source": ""
-   }
-  },
-  {
    "id": "b16",
    "x": 134,
-   "y": 1232,
+   "y": 752,
    "w": 560,
    "z": 1,
    "rot": 0,
@@ -359,7 +227,7 @@
   {
    "id": "b17",
    "x": 134,
-   "y": 1326,
+   "y": 846,
    "w": 560,
    "z": 1,
    "rot": 0,
@@ -381,7 +249,7 @@
   {
    "id": "b18",
    "x": 134,
-   "y": 1400,
+   "y": 920,
    "w": 560,
    "z": 1,
    "rot": 0,
@@ -403,7 +271,7 @@
   {
    "id": "b19",
    "x": 134,
-   "y": 1464,
+   "y": 984,
    "w": 560,
    "z": 1,
    "rot": 0,
@@ -425,7 +293,7 @@
   {
    "id": "b20",
    "x": 134,
-   "y": 1726,
+   "y": 1246,
    "w": 560,
    "z": 1,
    "rot": 0,
@@ -447,7 +315,7 @@
   {
    "id": "b66",
    "x": 134,
-   "y": 1780,
+   "y": 1300,
    "w": 560,
    "z": 1,
    "rot": 0,
@@ -469,7 +337,7 @@
   {
    "id": "b67",
    "x": 134,
-   "y": 1844,
+   "y": 1364,
    "w": 560,
    "z": 1,
    "rot": 0,
@@ -491,7 +359,7 @@
   {
    "id": "b68",
    "x": 134,
-   "y": 1964,
+   "y": 1484,
    "w": 560,
    "z": 1,
    "rot": 0,
@@ -513,7 +381,7 @@
   {
    "id": "b21",
    "x": 134,
-   "y": 2018,
+   "y": 1538,
    "w": 560,
    "z": 1,
    "rot": 0,
@@ -535,7 +403,7 @@
   {
    "id": "b22",
    "x": 134,
-   "y": 2082,
+   "y": 1602,
    "w": 560,
    "z": 1,
    "rot": 0,
@@ -557,13 +425,13 @@
   {
    "id": "b23",
    "x": 134,
-   "y": 2120,
+   "y": 1640,
    "w": 560,
    "z": 1,
    "rot": 0,
    "type": "text",
    "text": {
-    "text": "— [Mike Sendall, handwritten on Tim Berners-Lee’s “Information Management: A Proposal” (CERN, 1989)](https://info.cern.ch/Proposal.html)",
+    "text": "— [Mike Sendall, handwritten on Tim Berners-Lee’s “Information Management: A Proposal” (CERN, 1989), the proposal for the World Wide Web](https://info.cern.ch/Proposal.html)",
     "font": "Times New Roman",
     "size": 15,
     "bold": false,
@@ -579,139 +447,7 @@
   {
    "id": "b24",
    "x": 134,
-   "y": 2194,
-   "w": 560,
-   "z": 1,
-   "rot": 0,
-   "type": "text",
-   "text": {
-    "text": "❦",
-    "font": "Times New Roman",
-    "size": 22,
-    "bold": false,
-    "italic": false,
-    "align": "center",
-    "color": "#8a7f5a",
-    "outline": false,
-    "bg": "none",
-    "pad": 0,
-    "source": ""
-   }
-  },
-  {
-   "id": "b25",
-   "x": 134,
-   "y": 2258,
-   "w": 560,
-   "z": 1,
-   "rot": 0,
-   "type": "text",
-   "text": {
-    "text": "“The greatest thing a human soul ever does in this world is to *see* something, and tell what it *saw* in a plain way. Hundreds of people can talk for one who can think, but thousands can think for one who can see. To see clearly is poetry, prophecy, and religion,—all in one.”",
-    "font": "Times New Roman",
-    "size": 20,
-    "bold": false,
-    "italic": false,
-    "align": "left",
-    "color": "#000000",
-    "outline": false,
-    "bg": "none",
-    "pad": 0,
-    "source": ""
-   }
-  },
-  {
-   "id": "b26",
-   "x": 134,
-   "y": 2380,
-   "w": 560,
-   "z": 1,
-   "rot": 0,
-   "type": "text",
-   "text": {
-    "text": "— [John Ruskin, *Modern Painters*, vol. III (1856), pt. IV, ch. XVI](https://www.gutenberg.org/ebooks/38923)",
-    "font": "Times New Roman",
-    "size": 15,
-    "bold": false,
-    "italic": false,
-    "align": "right",
-    "color": "#4a4a3a",
-    "outline": false,
-    "bg": "none",
-    "pad": 0,
-    "source": ""
-   }
-  },
-  {
-   "id": "b27",
-   "x": 134,
-   "y": 2434,
-   "w": 560,
-   "z": 1,
-   "rot": 0,
-   "type": "text",
-   "text": {
-    "text": "❦",
-    "font": "Times New Roman",
-    "size": 22,
-    "bold": false,
-    "italic": false,
-    "align": "center",
-    "color": "#8a7f5a",
-    "outline": false,
-    "bg": "none",
-    "pad": 0,
-    "source": ""
-   }
-  },
-  {
-   "id": "b28",
-   "x": 134,
-   "y": 2498,
-   "w": 560,
-   "z": 1,
-   "rot": 0,
-   "type": "text",
-   "text": {
-    "text": "“Young man, in mathematics you don’t understand things, you just get used to them.”",
-    "font": "Times New Roman",
-    "size": 20,
-    "bold": false,
-    "italic": false,
-    "align": "left",
-    "color": "#000000",
-    "outline": false,
-    "bg": "none",
-    "pad": 0,
-    "source": ""
-   }
-  },
-  {
-   "id": "b29",
-   "x": 134,
-   "y": 2564,
-   "w": 560,
-   "z": 1,
-   "rot": 0,
-   "type": "text",
-   "text": {
-    "text": "— [John von Neumann, as told by Felix Smith in Gary Zukav, *The Dancing Wu Li Masters* (1979)](https://archive.org/details/10011395572-the-dancing-wu)",
-    "font": "Times New Roman",
-    "size": 15,
-    "bold": false,
-    "italic": false,
-    "align": "right",
-    "color": "#4a4a3a",
-    "outline": false,
-    "bg": "none",
-    "pad": 0,
-    "source": ""
-   }
-  },
-  {
-   "id": "b30",
-   "x": 134,
-   "y": 2642,
+   "y": 1714,
    "w": 560,
    "z": 1,
    "rot": 0,
@@ -733,7 +469,7 @@
   {
    "id": "b31",
    "x": 134,
-   "y": 2706,
+   "y": 1778,
    "w": 560,
    "z": 1,
    "rot": 0,
@@ -755,7 +491,7 @@
   {
    "id": "b32",
    "x": 134,
-   "y": 2996,
+   "y": 2068,
    "w": 560,
    "z": 1,
    "rot": 0,
@@ -777,73 +513,7 @@
   {
    "id": "b33",
    "x": 134,
-   "y": 3050,
-   "w": 560,
-   "z": 1,
-   "rot": 0,
-   "type": "text",
-   "text": {
-    "text": "❦",
-    "font": "Times New Roman",
-    "size": 22,
-    "bold": false,
-    "italic": false,
-    "align": "center",
-    "color": "#8a7f5a",
-    "outline": false,
-    "bg": "none",
-    "pad": 0,
-    "source": ""
-   }
-  },
-  {
-   "id": "b34",
-   "x": 134,
-   "y": 3114,
-   "w": 560,
-   "z": 1,
-   "rot": 0,
-   "type": "text",
-   "text": {
-    "text": "“On two occasions I have been asked,—“Pray, Mr. Babbage, if you put into the machine wrong figures, will the right answers come out?” In one case a member of the Upper, and in the other a member of the Lower, House put this question. I am not able rightly to apprehend the kind of confusion of ideas that could provoke such a question.”",
-    "font": "Times New Roman",
-    "size": 20,
-    "bold": false,
-    "italic": false,
-    "align": "left",
-    "color": "#000000",
-    "outline": false,
-    "bg": "none",
-    "pad": 0,
-    "source": ""
-   }
-  },
-  {
-   "id": "b35",
-   "x": 134,
-   "y": 3264,
-   "w": 560,
-   "z": 1,
-   "rot": 0,
-   "type": "text",
-   "text": {
-    "text": "— [Charles Babbage, *Passages from the Life of a Philosopher* (1864)](https://www.gutenberg.org/ebooks/57532)",
-    "font": "Times New Roman",
-    "size": 15,
-    "bold": false,
-    "italic": false,
-    "align": "right",
-    "color": "#4a4a3a",
-    "outline": false,
-    "bg": "none",
-    "pad": 0,
-    "source": ""
-   }
-  },
-  {
-   "id": "b36",
-   "x": 134,
-   "y": 3322,
+   "y": 2122,
    "w": 560,
    "z": 1,
    "rot": 0,
@@ -865,7 +535,7 @@
   {
    "id": "b37",
    "x": 134,
-   "y": 3386,
+   "y": 2186,
    "w": 560,
    "z": 1,
    "rot": 0,
@@ -887,7 +557,7 @@
   {
    "id": "b38",
    "x": 134,
-   "y": 3508,
+   "y": 2308,
    "w": 560,
    "z": 1,
    "rot": 0,
@@ -909,7 +579,7 @@
   {
    "id": "b39",
    "x": 134,
-   "y": 3562,
+   "y": 2362,
    "w": 560,
    "z": 1,
    "rot": 0,
@@ -931,7 +601,7 @@
   {
    "id": "b40",
    "x": 134,
-   "y": 3626,
+   "y": 2426,
    "w": 560,
    "z": 1,
    "rot": 0,
@@ -953,7 +623,7 @@
   {
    "id": "b41",
    "x": 134,
-   "y": 3776,
+   "y": 2576,
    "w": 560,
    "z": 1,
    "rot": 0,
@@ -975,7 +645,7 @@
   {
    "id": "b42",
    "x": 134,
-   "y": 3834,
+   "y": 2634,
    "w": 560,
    "z": 1,
    "rot": 0,
@@ -997,7 +667,7 @@
   {
    "id": "b43",
    "x": 134,
-   "y": 3898,
+   "y": 2698,
    "w": 560,
    "z": 1,
    "rot": 0,
@@ -1019,7 +689,7 @@
   {
    "id": "b44",
    "x": 134,
-   "y": 4020,
+   "y": 2820,
    "w": 560,
    "z": 1,
    "rot": 0,
@@ -1041,73 +711,7 @@
   {
    "id": "b45",
    "x": 134,
-   "y": 4074,
-   "w": 560,
-   "z": 1,
-   "rot": 0,
-   "type": "text",
-   "text": {
-    "text": "❦",
-    "font": "Times New Roman",
-    "size": 22,
-    "bold": false,
-    "italic": false,
-    "align": "center",
-    "color": "#8a7f5a",
-    "outline": false,
-    "bg": "none",
-    "pad": 0,
-    "source": ""
-   }
-  },
-  {
-   "id": "b46",
-   "x": 134,
-   "y": 4138,
-   "w": 560,
-   "z": 1,
-   "rot": 0,
-   "type": "text",
-   "text": {
-    "text": "Alles ist Wechselwirkung.\n(Everything is interaction.)",
-    "font": "Times New Roman",
-    "size": 20,
-    "bold": false,
-    "italic": false,
-    "align": "left",
-    "color": "#000000",
-    "outline": false,
-    "bg": "none",
-    "pad": 0,
-    "source": ""
-   }
-  },
-  {
-   "id": "b47",
-   "x": 134,
-   "y": 4204,
-   "w": 560,
-   "z": 1,
-   "rot": 0,
-   "type": "text",
-   "text": {
-    "text": "— [Alexander von Humboldt, diary of his American journey, 1 August 1803](https://de.wikiquote.org/wiki/Alexander_von_Humboldt)",
-    "font": "Times New Roman",
-    "size": 15,
-    "bold": false,
-    "italic": false,
-    "align": "right",
-    "color": "#4a4a3a",
-    "outline": false,
-    "bg": "none",
-    "pad": 0,
-    "source": ""
-   }
-  },
-  {
-   "id": "b48",
-   "x": 134,
-   "y": 4258,
+   "y": 2874,
    "w": 560,
    "z": 1,
    "rot": 0,
@@ -1129,7 +733,7 @@
   {
    "id": "b49",
    "x": 134,
-   "y": 4322,
+   "y": 2938,
    "w": 560,
    "z": 1,
    "rot": 0,
@@ -1151,7 +755,7 @@
   {
    "id": "b50",
    "x": 134,
-   "y": 4416,
+   "y": 3032,
    "w": 560,
    "z": 1,
    "rot": 0,
@@ -1173,7 +777,7 @@
   {
    "id": "b51",
    "x": 134,
-   "y": 4474,
+   "y": 3090,
    "w": 560,
    "z": 1,
    "rot": 0,
@@ -1195,7 +799,7 @@
   {
    "id": "b52",
    "x": 134,
-   "y": 4538,
+   "y": 3154,
    "w": 560,
    "z": 1,
    "rot": 0,
@@ -1217,7 +821,7 @@
   {
    "id": "b53",
    "x": 134,
-   "y": 4800,
+   "y": 3416,
    "w": 560,
    "z": 1,
    "rot": 0,
@@ -1239,7 +843,7 @@
   {
    "id": "b54",
    "x": 134,
-   "y": 4858,
+   "y": 3474,
    "w": 560,
    "z": 1,
    "rot": 0,
@@ -1261,7 +865,7 @@
   {
    "id": "b55",
    "x": 134,
-   "y": 4922,
+   "y": 3538,
    "w": 560,
    "z": 1,
    "rot": 0,
@@ -1283,7 +887,7 @@
   {
    "id": "b56",
    "x": 134,
-   "y": 5184,
+   "y": 3800,
    "w": 560,
    "z": 1,
    "rot": 0,
@@ -1305,7 +909,7 @@
   {
    "id": "b57",
    "x": 134,
-   "y": 5258,
+   "y": 3874,
    "w": 560,
    "z": 1,
    "rot": 0,
@@ -1327,7 +931,7 @@
   {
    "id": "b58",
    "x": 134,
-   "y": 5322,
+   "y": 3938,
    "w": 560,
    "z": 1,
    "rot": 0,
@@ -1349,7 +953,7 @@
   {
    "id": "b59",
    "x": 134,
-   "y": 5416,
+   "y": 4032,
    "w": 560,
    "z": 1,
    "rot": 0,
@@ -1371,7 +975,7 @@
   {
    "id": "b60",
    "x": 134,
-   "y": 5469,
+   "y": 4085,
    "w": 560,
    "z": 1,
    "rot": 0,
@@ -1393,7 +997,7 @@
   {
    "id": "b61",
    "x": 134,
-   "y": 5533,
+   "y": 4149,
    "w": 560,
    "z": 1,
    "rot": 0,
@@ -1415,7 +1019,7 @@
   {
    "id": "b62",
    "x": 134,
-   "y": 5600,
+   "y": 4216,
    "w": 560,
    "z": 1,
    "rot": 0,
@@ -1437,7 +1041,7 @@
   {
    "id": "b63",
    "x": 134,
-   "y": 5654,
+   "y": 4270,
    "w": 560,
    "z": 1,
    "rot": 0,
@@ -1459,7 +1063,7 @@
   {
    "id": "b64",
    "x": 134,
-   "y": 5718,
+   "y": 4334,
    "w": 560,
    "z": 1,
    "rot": 0,
@@ -1481,7 +1085,7 @@
   {
    "id": "b65",
    "x": 134,
-   "y": 5784,
+   "y": 4400,
    "w": 560,
    "z": 1,
    "rot": 0,
@@ -1503,7 +1107,7 @@
   {
    "id": "b69",
    "x": 134,
-   "y": 5838,
+   "y": 4454,
    "w": 560,
    "z": 1,
    "rot": 0,
@@ -1525,7 +1129,7 @@
   {
    "id": "b70",
    "x": 134,
-   "y": 5902,
+   "y": 4518,
    "w": 560,
    "z": 1,
    "rot": 0,
@@ -1547,7 +1151,7 @@
   {
    "id": "b71",
    "x": 134,
-   "y": 5995,
+   "y": 4611,
    "w": 560,
    "z": 1,
    "rot": 0,
@@ -1569,7 +1173,7 @@
   {
    "id": "b72",
    "x": 134,
-   "y": 6049,
+   "y": 4665,
    "w": 560,
    "z": 1,
    "rot": 0,
@@ -1591,7 +1195,7 @@
   {
    "id": "b73",
    "x": 134,
-   "y": 6113,
+   "y": 4729,
    "w": 560,
    "z": 1,
    "rot": 0,
@@ -1613,7 +1217,7 @@
   {
    "id": "b74",
    "x": 134,
-   "y": 6150,
+   "y": 4766,
    "w": 560,
    "z": 1,
    "rot": 0,
