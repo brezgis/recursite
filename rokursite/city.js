@@ -26,6 +26,23 @@ const ADS = [
   { id: 'grotte', title: 'Grotte du Calcul', tag: 'Computing, 17,000 years early.', url: R + 'lascaux/', font: "'Limelight'", ph: ['#3b1d0c', '#d98a3a'] },
   { id: 'brezvax', title: 'brezvax', tag: '1984. Every article real.', url: R + 'usenet/', font: "'VT323'", ph: ['#020c04', '#36ff7a'] },
   { id: 'arpanet', title: 'TIP ARPA', tag: 'Dial down to 1977. Log in as guest.', url: R + 'usenet/arpanet/', font: "'VT323'", ph: ['#020611', '#cfe3ff'] },
+  { id: 'basement', title: 'Anna’s Basement', tag: 'The pool is warm and the robots have towels.', url: 'https://basement.brezgis.com', font: "'Righteous'", ph: ['#0b2a33', '#f2b45a'] },
+  { id: 'zillow', title: 'Zillow', tag: 'Anna’s House comes with a robot butler.', url: R + 'zillow/', font: "'Righteous'", ph: ['#1c2e18', '#f2a0b8'] },
+  { id: 'guestbook', title: 'The Guestbook', tag: 'You should sign it while you are here.', url: R + 'guestbook/', font: "'Limelight'", ph: ['#5a1410', '#ffe2a8'] },
+  { id: 'wiicursite', title: 'The Wiicursite', tag: 'Every page in town is also a channel.', url: R + 'wiicursite/', font: "'Josefin Sans'", ph: ['#0a2140', '#a8ecff'] },
+  { id: 'words', title: 'Favorite Words', tag: 'Every word here was worth keeping.', url: R + 'favorite-words/', font: "'Cinzel Decorative'", ph: ['#0c1c14', '#f0e2c8'] },
+  { id: 'links', title: 'Links', tag: 'Each of these goes somewhere good.', url: R + 'links/', font: "'Bungee'", ph: ['#0a1430', '#f2b83a'] },
+  { id: 'gifs', title: 'Cool Gifs', tag: 'It is pronounced with a soft G.', url: R + 'cool-gifs/', font: "'Rubik Mono One'", ph: ['#0a0a28', '#ff3fa0'] },
+  { id: 'figures', title: 'Amazing Figures', tag: 'The mushroom has been in the amber since the Cretaceous.', url: R + 'amazing-figures/', font: "'Limelight'", ph: ['#0a1638', '#f0b040'] },
+  { id: 'quotes', title: 'Even More Quotes', tag: 'Somebody already said it better.', url: R + 'even-more-quotes/', font: "'Righteous'", ph: ['#1a0a1e', '#ff6a3a'] },
+  { id: 'weird', title: 'It’s Weird', tag: 'I need to share it with you.', url: R + 'its-weird-and-i-need-to-share/', font: "'Monoton'", ph: ['#180828', '#b45aff'] },
+  { id: 'erosion', title: 'On Erosion', tag: 'It is also about the end of all things.', url: R + 'on-erosion-and-the-end-of-all-things/', font: "'Cinzel Decorative'", ph: ['#2a0a08', '#ffa040'] },
+  { id: 'godel', title: 'quotes.txt', tag: 'Every quote here is one enormous number.', url: R + 'theres-a-gödel-number-for-that/', font: "'VT323'", ph: ['#04201c', '#ffe08a'] },
+  { id: 'journalism', title: 'Weird Journalism', tag: 'Somebody went out and reported all of this.', url: R + 'weird-journalism/', font: "'Limelight'", ph: ['#0a1218', '#ff5a3a'] },
+  { id: 'videos', title: 'Amazing Videos', tag: 'The crab gets to eat the onion ring.', url: R + 'amazing-videos/', font: "'Bungee'", ph: ['#04142a', '#ff7a3a'] },
+  { id: 'butter', title: 'Not Butter', tag: 'I can believe it.', url: R + 'i-can-believe-its-not-butter/', font: "'Righteous'", ph: ['#14120a', '#ffe04a'] },
+  { id: 'affine', title: 'I Guess It’s Like This', tag: 'I had no idea what it would be like.', url: R + 'i-had-no-idea-what-it-would-be-like-but-i-guess-its-like-this/', font: "'Josefin Sans'", ph: ['#0c1624', '#ffb45a'] },
+  { id: 'metro', title: 'Weird Guy Metro', tag: 'The shrimp has saved you a seat.', url: 'https://metro.brezgis.com', font: "'Bungee'", ph: ['#1b2445', '#ffc53a'] },
   { id: 'recursite', title: 'The Recursite', tag: 'A 1990s website, all the way down.', url: R, font: "'Limelight'", ph: ['#2a0d6e', '#ffde96'] },
 ];
 /* The ledger. Projects with a permanent place of their own (the club, the diner, the aquarium,
@@ -36,7 +53,7 @@ const CLAIMED = new Set(['ancient', 'corpora', 'flockquarium', 'soundscapade', '
 const MARQUEE = [
   { top: 'THE RECURSITE', big: 'FREE PAGES & PROGRAMS', url: R, ad: 'recursite', name: 'the recursite' },
   { top: 'NOW SHOWING', big: 'BREZVAX · 1984', url: R + 'usenet/', ad: 'brezvax', name: 'brezvax' },
-  { top: 'HELD OVER', big: 'THE WIICURSITE', url: R + 'wiicursite/', name: 'the wiicursite' },
+  { top: 'HELD OVER', big: 'THE WIICURSITE', url: R + 'wiicursite/', ad: 'wiicursite', name: 'the wiicursite' },
   { top: 'MIDNIGHT SHOW', big: 'GROTTE DU CALCUL', url: R + 'lascaux/', ad: 'grotte', name: 'Grotte du Calcul' },
   { top: 'LATE SHOW', big: 'TIP ARPA · 1977', url: R + 'usenet/arpanet/', ad: 'arpanet', name: 'TIP ARPA (1977)' },
 ];
@@ -155,17 +172,42 @@ function sprite(s, x, bottom, extra, k = 1) {
 const RAST = {}; let rastK = 0;
 const artPath = (n) => 'art/' + n + '.' + ((MAN[n] && MAN[n].fmt) || 'webp');
 const src = (n) => RAST[n] || artPath(n);
-const rasterK = () => Math.min(2.5, Math.max(1, scale * Math.min(devicePixelRatio || 1, 2)));
-async function rasterize(K) {
-  for (const n of Object.keys(MAN)) {
-    const z = MAN[n]; if (z.fmt !== 'svg' || /^skyline_/.test(n)) continue;  // the skyline only ever lives in a baked picture
-    const im = await loadImg(n); if (!im) continue;
-    const c = document.createElement('canvas'); c.width = Math.round(z.w * K); c.height = Math.round(z.h * K);
-    c.getContext('2d').drawImage(im, 0, 0, c.width, c.height);
-    const b = await new Promise((r) => c.toBlob(r)); if (!b) continue;
+/* Bitmap pixels per stage unit: exactly the screen's own pixels, so nothing is stretched. */
+const rasterK = () => Math.min(3, Math.max(1, scale * (devicePixelRatio || 1)));
+/* What the opening view is built from, and what only drives or floats through later. The first list
+   is fetched all at once as soon as this script runs; the second waits until the city is up. */
+const SCENE = [...new Set([...STREET.items, ...FAR.items, ...SHORE.items, ...BAY.items, ...CLOUDS.items].map((i) => i.s).concat('foliage', BOATS.map((b) => b[0])))];
+const LATER = [...new Set(LANES.flatMap((l) => l.cars).concat('blimp', 'balloon'))];
+/* some sprites stand on stage larger than their nominal size, so they are drawn larger too */
+const BIGGER = {}; for (const i of [...SHORE.items, ...BAY.items, { s: 'foliage', k: 1.1 }]) BIGGER[i.s] = Math.max(1, i.k || 1);
+/* Haze that never changes is painted into the bitmap. As a CSS filter or mask on something that
+   moves, it would be worked out again for every frame, which Firefox does for the whole layer. */
+const paler = (g, w, h) => {  // saturate(.85)
+  const d = g.getImageData(0, 0, w, h), p = d.data, S = .85;
+  for (let i = 0; i < p.length; i += 4) {
+    const l = (.213 * p[i] + .715 * p[i + 1] + .072 * p[i + 2]) * (1 - S);
+    p[i] = l + S * p[i]; p[i + 1] = l + S * p[i + 1]; p[i + 2] = l + S * p[i + 2];
+  }
+  g.putImageData(d, 0, 0);
+};
+const FINISH = {
+  hill: paler, bridge: paler, aquarium: paler,
+  clouds(g, w, h) {  // thin, and fading out toward the bottom
+    const f = g.createLinearGradient(0, 0, 0, h); f.addColorStop(.45, 'rgba(0,0,0,.55)'); f.addColorStop(.92, 'rgba(0,0,0,0)');
+    g.globalCompositeOperation = 'destination-in'; g.fillStyle = f; g.fillRect(0, 0, w, h);
+  },
+};
+async function rasterize(K, names) {
+  await Promise.all(names.map(async (n) => {
+    const z = MAN[n]; if (!z || z.fmt !== 'svg' || /^skyline_/.test(n)) return;  // the skyline only ever lives in a baked picture
+    const im = await loadImg(n); if (!im) return;
+    const k = K * (BIGGER[n] || 1), c = document.createElement('canvas'); c.width = Math.round(z.w * k); c.height = Math.round(z.h * k);
+    const g = c.getContext('2d'); g.drawImage(im, 0, 0, c.width, c.height);
+    if (FINISH[n]) FINISH[n](g, c.width, c.height);
+    const b = await new Promise((r) => c.toBlob(r)); if (!b) return;
     const old = RAST[n]; RAST[n] = URL.createObjectURL(b);
     if (old) setTimeout(() => URL.revokeObjectURL(old), 10000);
-  }
+  }));
 }
 function at(box, r) { return { left: px(r[0] * box.w), top: px(r[1] * box.h), width: px(r[2] * box.w), height: px(r[3] * box.h) }; }
 
@@ -179,10 +221,11 @@ function adEl(ad, w, h) {
   const d = el('div', 'ad' + (wide ? ' wide' : tall ? ' tall' : tiny ? ' tiny' : ' mid'), { width: px(w), height: px(h) });
   let tw = w;
   if (m) {
-    const i = el('img'); i.src = 'art/' + art + '.webp'; i.alt = ''; i.decoding = 'async';
-    if (wide) { const aw = Math.min(w * .64, h * 1.5); tw = w - aw * .86; Object.assign(i.style, { left: 'auto', right: 0, width: px(aw) }); d.style.background = m.edge; }
-    else if (m.fx != null) i.style.objectPosition = `${Math.round(m.fx * 100)}% ${Math.round(m.fy * 100)}%`;
-    d.appendChild(i);
+    const i = el('img'); i.src = 'art/' + (tall ? 'tall/' : '') + art + '.webp'; i.alt = ''; i.decoding = 'async';
+    if (wide) { const aw = Math.min(w * .64, h * 1.5); tw = w - aw * .86; Object.assign(i.style, { left: 'auto', right: 0, width: px(aw) }); d.style.background = m.edge;
+      d.append(i, el('div', 'melt', { width: px(aw * .16 + 1), right: px(aw * .84), background: `linear-gradient(to right, ${m.edge}, ${m.edge}00)` })); }
+    else if (m.fx != null && !tall) i.style.objectPosition = `${Math.round(m.fx * 100)}% ${Math.round(m.fy * 100)}%`;
+    if (!wide) d.appendChild(i);
   } else d.appendChild(el('div', 'ph', { background: `radial-gradient(70% 90% at 72% 40%, ${ad.ph[1]}, ${ad.ph[0]} 75%)` }));
   if (!wide) d.appendChild(el('div', 'shade'));
   const c = el('div', 'copy', wide ? { width: px(tw) } : null);
@@ -360,6 +403,12 @@ function blobURL(c) {
   if (!blobURLs.has(c)) { const p = new Promise((res) => c.toBlob((b) => res(URL.createObjectURL(b)))); blobURLs.set(c, p); baking.push(p); }  // encoded off the main thread
   return blobURLs.get(c);
 }
+/* A canvas of w by h stage units, holding the screen's own number of pixels; draw in stage units. */
+function stageCanvas(w, h) {
+  const c = document.createElement('canvas'); c.w = Math.ceil(w); c.h = Math.ceil(h);
+  c.width = Math.round(c.w * rastK); c.height = Math.round(c.h * rastK);
+  const g = c.getContext('2d'); g.scale(c.width / c.w, c.height / c.h); return [c, g];
+}
 function canvasAt(src, css) {
   const i = el('img', 'it', css); i.alt = ''; i.decoding = 'async';
   blobURL(src).then((u) => { i.src = u; }); return i;
@@ -367,7 +416,7 @@ function canvasAt(src, css) {
 let hazeCanvas = null;
 function hazeImage(W) {
   if (!hazeCanvas) {
-    const H = 150, c = document.createElement('canvas'); c.width = Math.ceil(W); c.height = H; const g = c.getContext('2d');
+    const H = 150, [c, g] = stageCanvas(W, H);
     let seed = 4242; const rnd = () => ((seed = (seed * 16807) % 2147483647) / 2147483647);
     for (const [col, hmin, hmax, wmin, wmax] of [['#6d3a9e', 40, 120, 30, 90], ['#5a2c8a', 18, 70, 24, 70]]) {
       g.fillStyle = col; let x = rnd() * 200;
@@ -393,11 +442,11 @@ function hazeImage(W) {
    with the colour of the water at that depth (strong at the horizon, gone by RF.depth, in ripple
    bands). Where reflections overlap, the nearer one simply covers the farther. Baked at half
    resolution on purpose: stretched back up, they come out soft, like reflections should. */
-const IMGS = {};
+const IMGS = {}, early = {};
 function loadImg(n) {
   const z = MAN[n]; if (!z) return Promise.resolve(null);
   if (IMGS[n]) return Promise.resolve(IMGS[n]);
-  const i = new Image(); i.src = artPath(n);
+  const i = early[n] || new Image(); if (!early[n]) i.src = artPath(n);
   return i.decode().then(() => (IMGS[n] = i), () => null);
 }
 const WATER = [[0, [215, 127, 182]], [.06, [164, 59, 163]], [.30, [108, 24, 141]], [.70, [76, 16, 118]], [1, [58, 12, 102]]], WATER_H = 680;
@@ -433,22 +482,22 @@ function reflImg(c, width) { return canvasAt(c, { left: '0px', top: px(HORIZON),
 let farCanvas = null;
 function farImage(w) {
   if (farCanvas) return farCanvas;
-  const H = 280, top = FAR.base - H, c = document.createElement('canvas'); c.width = Math.ceil(w); c.height = H; const g = c.getContext('2d');
-  hazeImage(w); g.drawImage(hazeCanvas, 0, HORIZON - 148 - top);
+  const H = 280, top = FAR.base - H, [c, g] = stageCanvas(w, H);
+  hazeImage(w); g.drawImage(hazeCanvas, 0, HORIZON - 148 - top, hazeCanvas.w, hazeCanvas.h);
   for (const it of shoreLayout().items) if (it.clear) { const hw = size(it.s).w * (it.k || 1); g.clearRect(it.x + hw * .08, 0, hw * .84, H); }  // the hill stands alone
   const t = document.createElement('canvas'), tg = t.getContext('2d');
   for (const it of farLayout().items) {
     const im = IMGS[it.s], z = size(it.s); if (!im) continue;
-    t.width = Math.ceil(z.w); t.height = Math.ceil(z.h); tg.clearRect(0, 0, t.width, t.height);
-    tg.save(); if (it.flip) { tg.translate(t.width, 0); tg.scale(-1, 1); } tg.drawImage(im, 0, 0, z.w, z.h); tg.restore();
+    t.width = Math.ceil(z.w * rastK); t.height = Math.ceil(z.h * rastK);
+    tg.save(); if (it.flip) { tg.translate(t.width, 0); tg.scale(-1, 1); } tg.drawImage(im, 0, 0, t.width, t.height); tg.restore();
     tg.globalCompositeOperation = 'source-atop'; tg.fillStyle = `rgba(96,52,150,${it.tint || .5})`; tg.fillRect(0, 0, t.width, t.height); tg.globalCompositeOperation = 'source-over';
-    g.drawImage(t, it.x, H - z.h);
+    g.drawImage(t, it.x, H - z.h, z.w, z.h);
   }
   return (farCanvas = c);
 }
 function farRefl(strip) {
   const { w } = farLayout(), c = farImage(w);
-  strip.appendChild(reflImg(bakeReflection('far', w, [{ img: c, x: 0, bottom: FAR.base, w: c.width, h: c.height }]), w));
+  strip.appendChild(reflImg(bakeReflection('far', w, [{ img: c, x: 0, bottom: FAR.base, w: c.w, h: c.h }]), w));
 }
 function shoreRefl(strip) {
   const { items, w } = shoreLayout();
@@ -469,7 +518,7 @@ const signCache = {};
 function signImage(text, w, h) {
   const key = text + w;
   if (!signCache[key]) {
-    const pad = 40, c = document.createElement('canvas'); c.width = Math.ceil(w); c.height = Math.ceil(h + pad); const g = c.getContext('2d');
+    const pad = 40, [c, g] = stageCanvas(w, h + pad);
     const fs = Math.round(h * .27); g.font = `700 ${fs}px 'Josefin Sans', sans-serif`; g.textAlign = 'center'; g.textBaseline = 'alphabetic';
     const n = text.length;
     [...text].forEach((ch, i) => {
@@ -499,7 +548,7 @@ function shoreLayout() {
 function farStrip(strip) {
   const { w } = farLayout(), c = farImage(w);
   farRefl(strip);
-  strip.appendChild(canvasAt(c, { left: '0px', top: px(FAR.base - c.height), width: px(c.width), height: px(c.height) }));
+  strip.appendChild(canvasAt(c, { left: '0px', top: px(FAR.base - c.h), width: px(c.w), height: px(c.h) }));
   strip.appendChild(glints('far', w, HORIZON + 6, 140, Math.round(w / 12), [4, 14]));
   return w;
 }
@@ -508,7 +557,7 @@ function farStrip(strip) {
 const glintCache = {};
 function glints(id, w, top, h, n, len) {
   if (!glintCache[id]) {
-    const c = document.createElement('canvas'); c.width = Math.ceil(w); c.height = h; const g = c.getContext('2d');
+    const [c, g] = stageCanvas(w, h);
     let seed = id.length * 7919; const rnd = () => ((seed = (seed * 16807) % 2147483647) / 2147483647);
     g.lineCap = 'round';
     for (let i = 0; i < n; i++) {
@@ -518,7 +567,7 @@ function glints(id, w, top, h, n, len) {
     }
     glintCache[id] = c;
   }
-  const c = glintCache[id]; return canvasAt(c, { left: '0px', top: px(top), width: px(c.width), height: px(c.height) });
+  const c = glintCache[id]; return canvasAt(c, { left: '0px', top: px(top), width: px(c.w), height: px(c.h) });
 }
 function cloudStrip(strip) {
   for (const it of CLOUDS.items) strip.appendChild(sprite(it.s, it.x, it.y, it.flip ? { transform: 'scaleX(-1)' } : null));
@@ -871,12 +920,20 @@ function hoverTips() {
 let idleT;
 function wake() { document.body.classList.remove('idle'); clearTimeout(idleT); idleT = setTimeout(() => document.body.classList.add('idle'), 3500); }
 
+/* A screen that needs more pixels (a bigger window, or a move to a Retina display) gets the bitmaps
+   and the baked pictures drawn again at its own size. */
+async function sharpen(K) {
+  rastK = K; await rasterize(K, [...SCENE, ...LATER].filter((n) => RAST[n]));
+  hazeCanvas = farCanvas = null; for (const o of [signCache, glintCache, bakeCache]) for (const k in o) delete o[k];
+}
 async function start() {
+  // the pictures start downloading now, together, instead of one after another behind the manifest
+  for (const n of SCENE) { const i = new Image(); i.src = `art/${n}.svg`; early[n] = i; }
   try { MAN = await (await fetch('art/manifest.json', { cache: 'no-cache' })).json(); } catch { MAN = {}; }
   const baked = new Set([...FAR.items, ...SHORE.items, ...BAY.items].map((i) => i.s).concat(BOATS.map((b) => b[0])));
   const within = (p, ms) => Promise.race([p, new Promise((r) => setTimeout(r, ms))]);
   measure(); rastK = rasterK();
-  await within(Promise.all([document.fonts.load("700 27px 'Josefin Sans'"), ...[...baked].map(loadImg), rasterize(rastK)]), 15000);
+  await within(Promise.all([document.fonts.load("700 27px 'Josefin Sans'"), ...[...new Set(ADS.map((a) => a.font))].map((f) => document.fonts.load('400 27px ' + f).catch(() => {})), ...[...baked].map(loadImg), rasterize(rastK, SCENE)]), 15000);
   drawMoon(); setInterval(drawMoon, 3600000);
   layer('clouds', CLOUDS.speed, cloudStrip);
   layer('far', FAR.speed, farStrip);
@@ -891,13 +948,15 @@ async function start() {
   await new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r)));
   t0 = performance.now() - (+Q.get('t') || 0) * 1000;
   document.body.classList.add('ready'); setTimeout(() => { const c = $('#curtain'); if (c) c.remove(); }, 1600);
-  preload(Object.keys(MAN).filter((k) => /^(ad|mini)_/.test(k)));  // posters decoded before their first turn
-  preload(['taxi', 'sedan', 'pickup', 'bus', 'van', 'blimp', 'foliage', 'clouds', 'balloon']);
-  // a window that grows a lot needs sharper bitmaps; otherwise the ones in hand are laid out again
+  // Traffic and the things in the sky. Posters are fetched when their turn comes: a sign never turns
+  // before its next poster has decoded, so nothing is downloaded for a visitor who has already gone.
+  rasterize(rastK, LATER).then(() => preload(LATER));
+  // a window that grows needs sharper bitmaps; otherwise the ones in hand are laid out again
   addEventListener('resize', () => { clearTimeout(start.r); start.r = setTimeout(() => {
     measure(); const K = rasterK();
-    if (K > rastK * 1.25) { rastK = K; rasterize(K).then(layout); } else layout();
+    if (K > rastK * 1.08) sharpen(K).then(layout); else layout();
   }, 150); });
+  (function watchDPR() { matchMedia(`(resolution: ${devicePixelRatio}dppx)`).addEventListener('change', () => { dispatchEvent(new Event('resize')); watchDPR(); }, { once: true }); })();
   // billboards take turns: one turns every few seconds
   // nobody is watching a hidden tab: skip the turns rather than build signs for it
   let bi = 0;

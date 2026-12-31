@@ -241,4 +241,53 @@ function samogitia() {
     wtitle('Samogitia Records', { x: 50, y: 14, size: 7.5, color: '#7a4a22', font: SERIF }));
 }
 
-export const WII_ART = { recursite, notbell, annasArxiv, honeypot, whatThePh, annagram, stochasticShore, bukvarium, brezgiLv, snowGlobe, dinoTrain, grotte, namedayParty, corporaCafe, petroglyphs, flockquarium, flyParadise, noosphere, lavaHash, ancientClub, soundscapade, snridworld, shabaqo, myHouse, myTown, theLab, samogitia, brezvax };
+// Anna's Basement (basement.brezgis.com): the bath-house in the rock under the cellar doors
+function myBasement() {
+  return banner({ bg: 'radial-gradient(90% 110% at 50% 58%, #2f8a8f 0, #17404f 45%, #0b1626 100%)', tint: '#173c4a' },
+    sparkles(12, { y0: 3, y1: 45, size: 1.1, color: '#ffe0a0', seed: 43 }),
+    `<div class="fog"></div>`,
+    pane('bathhouse', { x: 50, y: 61, w: 42, anim: 'bob', dur: 6, amp: .7 }),
+    wtitle('Anna’s Basement', { x: 50, y: 13, size: 8.5, dark: true }));
+}
+
+// the listing for Anna's House, with the robot butler showing it
+function zillow() {
+  return banner({ bg: 'linear-gradient(180deg,#7cc4f4 0,#d4eefc 62%,#a8d880 63%,#6fb850 100%)', tint: '#a8d8f0', scan: true },
+    `<div class="fog"></div>`,
+    pane('bungalow', { x: 36, y: 60, w: 38 }),
+    pane('forsale', { x: 70, y: 64, w: 22 }),
+    box('<div class="zl-price">$4,000,000</div>', { x: 72.1, y: 61.8, w: 12, z: 3 }),
+    pane('butler', { x: 88, y: 62, w: 19, anim: 'bob', dur: 3, z: 4 }),
+    wtitle('Zillow', { x: 50, y: 15, size: 10, color: '#1b6fe0' }));
+}
+
+// the guestbook keeps the recursite's own paper and type
+function guestbook() {
+  return banner({ bg: 'linear-gradient(180deg,#ffffe6 0,#ffffcc 100%)', tint: '#fbf6c4' },
+    pane('guestbook', { x: 50, y: 62, w: 42, anim: 'sway', dur: 5, amp: .25, reflect: true }),
+    sparkles(6, { x0: 55, x1: 80, y0: 30, y1: 60, color: '#4aa8f0', seed: 19 }),
+    wtitle('Sign my Guestbook!', { x: 50, y: 15, size: 8.5, color: '#cc0000', font: "'Times New Roman', Times, serif" }),
+    glint(6, 2));
+}
+
+// RecurCity (rokursite): the same pages as billboards in a city at night
+function rokursite() {
+  return banner({ bg: 'linear-gradient(180deg,#10033d 0,#3a0090 38%,#a516ad 66%,#ee55af 80%,#ffde96 100%)', tint: '#4a1080' },
+    sparkles(14, { y0: 3, y1: 38, size: 1.1, seed: 37 }),
+    pane('moon', { x: 11, y: 20, w: 8 }),
+    pane('nightcity', { x: 50, y: 63, w: 44, anim: 'bob', dur: 6, amp: .5 }),
+    pane('airship', { x: 86, y: 36, w: 14, anim: 'drift', dur: 11, amp: .6 }),
+    wtitle('RecurCity', { x: 50, y: 13, size: 9.5, dark: true, font: SERIF, spacing: .06 }));
+}
+
+// weird-guy-metro (metro.brezgis.com): inside the car, with the shrimp and the moth who carries his fish
+function metro() {
+  return banner({ bg: 'linear-gradient(180deg,#fff6e0 0,#f7e7c6 70%,#e2cda4 100%)', tint: '#f3e2c0', cls: 'mt' },
+    `<div class="mt-win"><i></i></div><div class="mt-seat"></div>`,
+    `<div class="mt-pole" style="left:8%"></div><div class="mt-pole" style="left:92%"></div>`,
+    pane('shrimpguy', { x: 28, y: 67, w: 22, anim: 'sway', dur: 2.6, amp: .5, z: 3 }),
+    pane('mothguy', { x: 72, y: 69, w: 21, anim: 'sway', dur: 3.1, delay: -1, amp: .4, z: 3 }),
+    `<div class="mt-led">Weird Guy Metro</div>`);
+}
+
+export const WII_ART = { recursite, notbell, annasArxiv, honeypot, whatThePh, annagram, stochasticShore, bukvarium, brezgiLv, snowGlobe, dinoTrain, grotte, namedayParty, corporaCafe, petroglyphs, flockquarium, flyParadise, noosphere, lavaHash, ancientClub, soundscapade, snridworld, shabaqo, myHouse, myTown, theLab, samogitia, brezvax, myBasement, zillow, guestbook, rokursite, metro };

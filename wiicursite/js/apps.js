@@ -33,5 +33,10 @@ export const APPS = {
   mytown:        { title: 'my-town',              art: W.myTown,         url: 'https://town.brezgis.com',               home: 'recursite' },
   thelab:        { title: 'cloud-spring-harbor',  art: W.theLab,         url: 'https://lab.brezgis.com',                home: 'recursite' },
   samogitia:     { title: 'samogitia-records',    art: W.samogitia,      url: 'https://samogitia.brezgis.com',          home: 'recursite' },
+  mybasement:    { title: 'my-basement',          art: W.myBasement,     url: 'https://basement.brezgis.com',           home: 'recursite' },
+  zillow:        { title: 'zillow',               art: W.zillow,         url: 'https://recursite.brezgis.com/zillow/',  home: 'recursite' },
+  guestbook:     { title: 'guestbook',            art: W.guestbook,      url: 'https://recursite.brezgis.com/guestbook/', home: 'recursite' },
+  rokursite:     { title: 'rokursite',            art: W.rokursite,      url: 'https://recursite.brezgis.com/rokursite/', home: 'recursite' },
+  metro:         { title: 'weird-guy-metro',      art: W.metro,          url: 'https://metro.brezgis.com',              home: 'recursite' },
   brezvax:       { title: 'brezvax',              art: W.brezvax,        url: 'https://recursite.brezgis.com/usenet/',  home: 'recursite' },
 };

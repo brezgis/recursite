@@ -129,7 +129,6 @@ body.idle { cursor: none; }
 }
 
 #boats, #boats-far { position: absolute; left: 0; top: 0; width: 100%; height: 1080px; pointer-events: none; z-index: 0; }
-#shore .it { filter: saturate(.85); }
 
 /* signs painted in HTML */
 .sign { display: flex; align-items: center; justify-content: center; text-align: center; overflow: hidden; text-decoration: none; font-weight: 700; letter-spacing: .06em; }
@@ -138,7 +137,8 @@ body.idle { cursor: none; }
 
 /* billboards: wide ones keep the poster whole on the right and set the copy on a matching panel */
 .ad .copy { position: absolute; inset: 0; }
-.ad.wide img { left: auto; right: 0; object-fit: cover; -webkit-mask-image: linear-gradient(to right, transparent, #000 16%); mask-image: linear-gradient(to right, transparent, #000 16%); }
+.ad.wide img { left: auto; right: 0; object-fit: cover; }
+.ad.wide .melt { position: absolute; top: 0; bottom: 0; }  /* the poster's left edge melts into the panel's colour */
 .ad.wide .copy { right: auto; display: flex; flex-direction: column; justify-content: center; padding: 0 0 0 7cqh; gap: 4cqh; }
 .ad.wide .t { position: static; font-size: 25cqh; line-height: 1; white-space: nowrap; }
 .ad.wide .t span { transform-origin: left center; }
@@ -181,7 +181,6 @@ body.idle { cursor: none; }
 
 @media (prefers-reduced-motion: reduce) { .shim, .neon .nw > span, .neon.vert > span, .egg-fly i, .egg-term i { animation: none; } .neon .nw > span, .neon.vert > span { opacity: 1; } }
 
-#clouds .it { opacity: .55; -webkit-mask-image: linear-gradient(to bottom, #000 45%, transparent 92%); mask-image: linear-gradient(to bottom, #000 45%, transparent 92%); }
 
 /* small posters are art only; tall banners run their title down the screen */
 /* small posters: the painted art cropped to its subject, a little title strip at the foot */

@@ -89,7 +89,8 @@ DEFAULT_LAYOUT.forEach((id) => { if (id && !layout.includes(id)) { const k = lay
 // opens the recursite's Health and Safety page. They run like channels but have no tiles.
 const RECURSITE = 'https://recursite.brezgis.com/';
 const SD_PAGES = ['favorite-words', 'links', 'cool-gifs', 'amazing-figures', 'even-more-quotes', 'its-weird-and-i-need-to-share',
-  'on-erosion-and-the-end-of-all-things', 'theres-a-gödel-number-for-that', 'weird-journalism', 'amazing-videos', 'i-can-believe-its-not-butter'];
+  'on-erosion-and-the-end-of-all-things', 'theres-a-gödel-number-for-that', 'weird-journalism', 'amazing-videos', 'i-can-believe-its-not-butter',
+  'i-had-no-idea-what-it-would-be-like-but-i-guess-its-like-this'];
 SD_PAGES.forEach((slug) => { CHANNELS['sd:' + slug] = { title: slug, url: RECURSITE + slug + '/' }; });
 CHANNELS.healthsafety = { title: 'Health and Safety', url: RECURSITE + 'healthsafety/' };
 const save = () => { try { localStorage.setItem('wii-mode-layout', JSON.stringify(layout)); } catch { } };
@@ -208,8 +209,7 @@ if (document.readyState === 'complete') setTimeout(eagerAll, 300); else addEvent
 // Hovering a channel fetches its full-size sprites, so the preview opens sharp.
 const fetched = new Set();
 function prefetchFull(tile) {
-  const urls = [...tile.querySelectorAll('img')].map((i) => i.getAttribute('src'))
-    .concat((tile.innerHTML.match(/img\/sm\/[\w-]+\.webp/g) || [])).filter((u) => u && u.includes('img/sm/')).map((u) => u.replace('img/sm/', 'img/'));
+  const urls = (fullArt(tile.innerHTML).match(/img\/(?:lg\/)?[\w-]+\.webp/g) || []);
   for (const u of urls) if (!fetched.has(u)) { fetched.add(u); const im = new Image(); im.decoding = 'async'; im.src = u; }
 }
 // Keyboard hover. With no Wii Remote, focus is the pointer: whatever has keyboard focus glows
@@ -322,11 +322,14 @@ function paintBackdrop(canvas, art) {
   img.onload = () => g.drawImage(img, 0, 0, 48, 25);
   img.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(art.replace('<svg ', '<svg xmlns="http://www.w3.org/2000/svg" width="384" height="200" '));
 }
+// Tiles use the small sprites. The preview is four times as wide, so it takes the full ones, and
+// where it is drawn wider than about 1400 real pixels (a Retina screen) the large ones.
+const fullArt = (s) => s.replaceAll('img/sm/', 1536 * scale * (devicePixelRatio || 1) > 1400 ? 'img/lg/' : 'img/');
 function buildPreview(slot) {
   pvSlot = slot;
   const ch = CHANNELS[layout[slot]];
   // banners keep their tile shape; a blurred copy fills the wider preview screen
-  const art = ch.art().replaceAll('img/sm/', 'img/');   // tiles use small sprites; the full-screen preview the full ones
+  const art = fullArt(ch.art());
   $('#pvBanner').innerHTML = `<canvas class="pvback" width="48" height="25"></canvas><div class="pvfront">${art}</div>` + (ch.msg ? `<div class="pvmsg">${ch.msg}</div>` : '');
   paintBackdrop($('#pvBanner .pvback'), art);
   $('#pvStart').classList.toggle('disabled', !ch.url);

@@ -25,5 +25,6 @@ export const DEFAULT_LAYOUT = [
   'flock', 'fly', 'noosphere', 'lavahash',
   'ancientclub', 'soundscapade', 'snridworld', 'shabaqo',
   'myhouse', 'mytown', 'thelab', 'samogitia',
-  ...Array(19).fill(null), 'brezvax',
+  'mybasement', 'zillow', 'guestbook', 'rokursite',
+  'metro', ...Array(14).fill(null), 'brezvax',
 ];

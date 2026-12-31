@@ -1,0 +1,36 @@
+<!-- the menu's bottom bar: a file of its own, so its blurs are drawn once and the result is reused -->
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="400" viewBox="0 680 1920 400">
+  <defs>
+    <linearGradient id="barFill" x1="0" y1="781" x2="0" y2="1080" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#cfd1d6"/>
+      <stop offset=".45" stop-color="#d6d8dc"/>
+      <stop offset="1" stop-color="#ced2da"/>
+    </linearGradient>
+    <filter id="blur24" x="-10%" y="-50%" width="120%" height="200%"><feGaussianBlur stdDeviation="22"/></filter>
+    <filter id="blur6" x="-10%" y="-50%" width="120%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+    <clipPath id="below"><path id="belowPath" d="M0,781 L290,781 C485,781 485,896 680,896 L1240,896 C1435,896 1435,781 1630,781 L1920,781 L1920,1080 L0,1080 Z"/></clipPath>
+    <clipPath id="above"><path d="M0,0 L1920,0 L1920,781 L1630,781 C1435,781 1435,896 1240,896 L680,896 C485,896 485,781 290,781 L0,781 Z"/></clipPath>
+  </defs>
+  <!-- soft white glow pooled above the curve -->
+  <g clip-path="url(#above)">
+    <path d="M-40,781 L290,781 C485,781 485,896 680,896 L1240,896 C1435,896 1435,781 1630,781 L1960,781" stroke="#fff" stroke-opacity=".75" stroke-width="70" fill="none" filter="url(#blur24)"/>
+  </g>
+  <path d="M0,781 L290,781 C485,781 485,896 680,896 L1240,896 C1435,896 1435,781 1630,781 L1920,781 L1920,1080 L0,1080 Z" fill="url(#barFill)"/>
+  <g clip-path="url(#below)">
+    <!-- shadow cast by the lip of the curve -->
+    <path d="M-40,781 L290,781 C485,781 485,896 680,896 L1240,896 C1435,896 1435,781 1630,781 L1960,781" stroke="#8d8f96" stroke-opacity=".55" stroke-width="60" fill="none" filter="url(#blur24)"/>
+    <!-- lower sheen -->
+    <rect x="0" y="1018" width="1920" height="4" fill="#fff" opacity=".35" filter="url(#blur6)"/>
+    <!-- recessed grooves the round buttons sit in -->
+    <g class="groove">
+      <rect x="-200" y="812" width="505" height="216" rx="108" fill="#dfe0e4"/>
+      <rect x="-200" y="812" width="505" height="216" rx="108" fill="none" stroke="#b9bbc1" stroke-width="3"/>
+      <rect x="-200" y="816" width="501" height="210" rx="105" fill="none" stroke="#fff" stroke-opacity=".7" stroke-width="2" transform="translate(0 4)"/>
+      <rect x="1615" y="812" width="505" height="216" rx="108" fill="#dfe0e4"/>
+      <rect x="1615" y="812" width="505" height="216" rx="108" fill="none" stroke="#b9bbc1" stroke-width="3"/>
+      <rect x="1619" y="816" width="501" height="210" rx="105" fill="none" stroke="#fff" stroke-opacity=".7" stroke-width="2" transform="translate(0 4)"/>
+    </g>
+  </g>
+  <path d="M-10,781 L290,781 C485,781 485,896 680,896 L1240,896 C1435,896 1435,781 1630,781 L1930,781" stroke="#a9dcee" stroke-width="9" fill="none"/>
+  <path d="M-10,781 L290,781 C485,781 485,896 680,896 L1240,896 C1435,896 1435,781 1630,781 L1930,781" stroke="#45bde6" stroke-width="5" fill="none"/>
+</svg>
