@@ -1,3 +1,5 @@
+<div align="center">
+
 # the recursite
 
 This is a 1990s-themed website tucked inside a 2020s one. It is the back room where the small projects live, the ones too little for
@@ -5,7 +7,9 @@ the front page that still deserve to be shared with the world.
 
 **Visit it at [recursite.brezgis.com](https://recursite.brezgis.com).**
 
-![Scrolling down the pale-yellow front page, past the list of projects, to the links for the Wii and Roku versions](docs/demo.webp)
+<img src="docs/demo.webp" alt="Scrolling down the pale-yellow front page, past the list of projects, to the links for the Wii and Roku versions" width="100%">
+
+</div>
 
 It is built (deliberately) in the style of a 1994–96 academic or government "open-file report", with Times New Roman, a pale-yellow
 background, a rainbow divider reincarnated in CSS, classic blue hyperlinks, and a fake Windows 95 pop-up window. It is static HTML
@@ -23,12 +27,40 @@ Most of the projects on the front page have repos of their own. These live in th
 - The Miscellaneous pages collect favorite words, links, gifs, figures, videos, quotes, weird journalism, and some things that are
   harder to describe.
 
-| | |
-|---|---|
-| ![Turning a page of the Wii menu and opening the corpora café channel](docs/wiicursite.webp) | ![Opening a letter from David Hilbert on the Wii Message Board](docs/wii-message-board.webp) |
-| Every project has its own channel on the Wii menu. | The Message Board has letters on it, and this one is from David Hilbert. |
-| ![Drifting past the buildings and billboards of a purple city at night](docs/rokursite.webp) | ![Scrolling through a parody listing for a four-million-dollar house with half a bathroom](docs/zillow.webp) |
-| The rokursite drifts through RecurCity at night, and the signs lead to the projects. | The house is on the market, and it has a levitating robot butler. |
+<table>
+<tr>
+<td width="50%" align="center" valign="top">
+
+<img src="docs/wiicursite.webp" alt="Turning a page of the Wii menu and opening the corpora café channel" width="100%">
+
+Every project has its own channel on the Wii menu.
+
+</td>
+<td width="50%" align="center" valign="top">
+
+<img src="docs/wii-message-board.webp" alt="Opening a letter from David Hilbert on the Wii Message Board" width="100%">
+
+The Message Board has letters on it, and this one is from David Hilbert.
+
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
+
+<img src="docs/rokursite.webp" alt="Drifting past the buildings and billboards of a purple city at night" width="100%">
+
+The rokursite drifts through RecurCity at night, and the signs lead to the projects.
+
+</td>
+<td width="50%" align="center" valign="top">
+
+<img src="docs/zillow.webp" alt="Scrolling through a parody listing for a four-million-dollar house with half a bathroom" width="100%">
+
+The house is on the market, and it has a levitating robot butler.
+
+</td>
+</tr>
+</table>
 
 ## Turtles all the way down
 
@@ -37,7 +69,7 @@ The 1990s are only the top layer. The rest of this section gives the secrets awa
 <details>
 <summary>What is underneath</summary>
 
-![Logging in to brezvax as a guest in 1984 and starting to read the news](docs/brezvax.webp)
+<p align="center"><img src="docs/brezvax.webp" alt="Logging in to brezvax as a guest in 1984 and starting to read the news" width="100%"></p>
 
 - Hidden in the front page is a door to **brezvax**, a 1984 Usenet site: a
   green-phosphor terminal with a guest login, a newsreader, a mailbox, and a shell.
