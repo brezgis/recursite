@@ -440,6 +440,8 @@ body.running:not(.home) #homeBtn { display: block; }
 .mt-pole { position: absolute; top: 0; bottom: 0; width: 1.7cqw; margin-left: -.85cqw; z-index: 2; background: linear-gradient(90deg, #ffe27a, #ffc22e 45%, #d99a12); }
 .mt-led { position: absolute; left: 50%; top: 5%; z-index: 5; transform: translateX(-50%); padding: .9cqw 3cqw .7cqw; border-radius: 1.6cqw; white-space: nowrap; background: #17120f; box-shadow: 0 .4cqw 1cqw rgba(60,40,10,.35);
   font: 400 9.4cqw/.92 VT323, monospace; letter-spacing: .03em; color: #ff4a32; text-shadow: 0 0 .22em rgba(255,60,30,.75); }
+/* fishk: the hill */
+.fk-hill { position: absolute; inset: 0; width: 100%; height: 100%; }
 /* brezvax: the terminal's screen */
 .term { position: relative; } .term > img { display: block; width: 100%; }
 .tscr { position: absolute; padding: 3% 4%; overflow: hidden; font: 400 2.2cqw/1.2 VT323, monospace; color: #5aff8a; text-shadow: 0 0 .3em rgba(90,255,138,.7); }

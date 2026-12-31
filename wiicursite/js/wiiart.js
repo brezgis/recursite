@@ -290,4 +290,22 @@ function metro() {
     `<div class="mt-led">Weird Guy Metro</div>`);
 }
 
-export const WII_ART = { recursite, notbell, annasArxiv, honeypot, whatThePh, annagram, stochasticShore, bukvarium, brezgiLv, snowGlobe, dinoTrain, grotte, namedayParty, corporaCafe, petroglyphs, flockquarium, flyParadise, noosphere, lavaHash, ancientClub, soundscapade, snridworld, shabaqo, myHouse, myTown, theLab, samogitia, brezvax, myBasement, zillow, guestbook, rokursite, metro };
+// fishk (fish.brezgis.com): fish dressed as modern paintings, walking over a hill of very large pixels in step
+function fishk() {
+  const px = (x, y, w, h, c) => `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${c}"/>`;
+  const cloud = (x, y) => px(x + 4, y, 7, 2, '#fff') + px(x + 1, y + 2, 14, 2, '#fff') + px(x, y + 4, 18, 1, '#dfe9ff') + px(x + 3, y + 5, 11, 1, '#a9bdf0');
+  let hill = '';
+  for (let x = 0; x < 96; x += 2) {   // two pixels a column: a bright crest, then darker and darker grass
+    const y = 37 + Math.round(((x - 46) / 17) ** 2);
+    hill += px(x, y, 2, 50, '#8fce2a') + px(x, y + 2 + (x / 2) % 2, 2, 50, '#5fae1f') + px(x, y + 6 + (x / 2) % 3 % 2, 2, 50, '#3f8f1c') + px(x, y + 10 + (x / 2) % 2, 2, 50, '#2a6f1e');
+  }
+  const flower = (x, y, c) => px(x, y + 2, 1, 3, '#b6ec5a') + px(x - 1, y + 1, 3, 1, c) + px(x, y, 1, 3, c) + px(x, y + 1, 1, 1, '#fff3a0');
+  const svg = `<svg class="fk-hill" viewBox="0 0 96 50" preserveAspectRatio="none" shape-rendering="crispEdges">${cloud(5, 9)}${cloud(74, 5)}${cloud(60, 20)}${hill}${flower(9, 44, '#ff6a5a')}${flower(33, 44, '#c9a0ff')}${flower(64, 44, '#ff9ad0')}${flower(87, 45, '#ffb52e')}</svg>`;
+  return banner({ bg: 'linear-gradient(180deg,#1c46cc 0,#2f74f0 45%,#8cc4ff 80%)', tint: '#4a8af0' }, svg,
+    pane('fishk1', { x: 19, y: 60, w: 26, anim: 'bob', dur: .56, amp: .45, rot: -3, z: 3 }),
+    pane('fishk2', { x: 49, y: 56, w: 26, anim: 'bob', dur: .56, delay: -.56, amp: .45, z: 3 }),
+    pane('fishk3', { x: 80, y: 61, w: 27, anim: 'bob', dur: .56, amp: .45, rot: 4, z: 3 }),
+    wtitle('fishk', { x: 50, y: 16, size: 13, dark: true }));
+}
+
+export const WII_ART = { recursite, notbell, annasArxiv, honeypot, whatThePh, annagram, stochasticShore, bukvarium, brezgiLv, snowGlobe, dinoTrain, grotte, namedayParty, corporaCafe, petroglyphs, flockquarium, flyParadise, noosphere, lavaHash, ancientClub, soundscapade, snridworld, shabaqo, myHouse, myTown, theLab, samogitia, brezvax, myBasement, zillow, guestbook, rokursite, metro, fishk };

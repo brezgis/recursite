@@ -43,6 +43,7 @@ const ADS = [
   { id: 'butter', title: 'Not Butter', tag: 'I can believe it.', url: R + 'i-can-believe-its-not-butter/', font: "'Righteous'", ph: ['#14120a', '#ffe04a'] },
   { id: 'affine', title: 'I Guess It’s Like This', tag: 'I had no idea what it would be like.', url: R + 'i-had-no-idea-what-it-would-be-like-but-i-guess-its-like-this/', font: "'Josefin Sans'", ph: ['#0c1624', '#ffb45a'] },
   { id: 'metro', title: 'Weird Guy Metro', tag: 'The shrimp has saved you a seat.', url: 'https://metro.brezgis.com', font: "'Bungee'", ph: ['#1b2445', '#ffc53a'] },
+  { id: 'fishk', title: 'fishk', tag: 'These fishk were meant for walking.', url: 'https://fish.brezgis.com', font: "'Righteous'", ph: ['#0d3a10', '#5aa0ff'] },
   { id: 'recursite', title: 'The Recursite', tag: 'A 1990s website, all the way down.', url: R, font: "'Limelight'", ph: ['#2a0d6e', '#ffde96'] },
 ];
 /* The ledger. Projects with a permanent place of their own (the club, the diner, the aquarium,

@@ -38,5 +38,6 @@ export const APPS = {
   guestbook:     { title: 'guestbook',            art: W.guestbook,      url: 'https://recursite.brezgis.com/guestbook/', home: 'recursite' },
   rokursite:     { title: 'rokursite',            art: W.rokursite,      url: 'https://recursite.brezgis.com/rokursite/', home: 'recursite' },
   metro:         { title: 'weird-guy-metro',      art: W.metro,          url: 'https://metro.brezgis.com',              home: 'recursite' },
+  fishk:         { title: 'fishk',                art: W.fishk,          url: 'https://fish.brezgis.com',               home: 'recursite' },
   brezvax:       { title: 'brezvax',              art: W.brezvax,        url: 'https://recursite.brezgis.com/usenet/',  home: 'recursite' },
 };

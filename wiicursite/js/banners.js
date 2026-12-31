@@ -26,5 +26,5 @@ export const DEFAULT_LAYOUT = [
   'ancientclub', 'soundscapade', 'snridworld', 'shabaqo',
   'myhouse', 'mytown', 'thelab', 'samogitia',
   'mybasement', 'zillow', 'guestbook', 'rokursite',
-  'metro', ...Array(14).fill(null), 'brezvax',
+  'metro', 'fishk', ...Array(13).fill(null), 'brezvax',
 ];
